@@ -12,19 +12,6 @@ A research implementation of a structured multi-agent HAZOP workshop. The backen
 
 The review protocol separates scenario credibility from safeguard and action quality. Agreement is tracked separately from technical validity; incomplete review coverage and dissent are retained. The standalone P&ID parser provides local CV/OCR and vision-model fusion.
 
-## Case-study report and HAZOP worksheet
-
-The GPT-6.1-sol procedural HAZOP case study is documented in two files:
-
-| File | Contents |
-|---|---|
-| **[HAZOP technical report (Word)](docs/HAZOP_Technical_Report.docx)** | Process and procedure basis, final consolidated HAZOP findings, action register, atomic scenario schedule, panel review trace and Chair adjudications |
-| **[GPT-6.1-sol HAZOP worksheet (Excel)](docs/GPT6.1_HAZOP_Worksheet_review.xlsx)** | Complete 172-scenario final worksheet, validity assessments, panel voting records, and separate records of the two Chair-rejected scenarios and the one Chair-introduced scenario |
-
-The distinction between the reported populations is important: **Round 2 reviewed 173 preliminary scenarios** (Table 6 of the manuscript), while **Round 3 retained 171, rejected two duplicate scenarios and introduced one**, producing **172 final scenarios** (Table 1). Panel agreement and technical validity are separate assessments.
-
-GitHub may not display a full preview of the Excel or Word attachments. Open the linked files in Microsoft Excel/Word or download them using GitHub's **Download raw file** control.
-
 ## Source code
 
 | Module | Responsibility |
@@ -51,3 +38,6 @@ The backend expects its browser assets in `src/static/`; those assets were not s
 
 See [technical notes](docs/implementation.md) for endpoints and validation scope. AI-generated HAZOP findings require qualified engineering review before operational use.
 
+## Case-study report and HAZOP worksheet
+
+The [technical report](docs/HAZOP_Technical_Report.docx) and [GPT-6.1-sol HAZOP worksheet (.xlsx)](docs/GPT6.1_HAZOP_Worksheet_review.xlsx) document the 172 final scenarios, following Chair review of 173 preliminary scenarios, with two excluded and one added.
