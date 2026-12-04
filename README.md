@@ -40,4 +40,4 @@ See [technical notes](docs/implementation.md) for endpoints and validation scope
 
 ## Case-study report and HAZOP worksheet
 
-The [technical report](docs/HAZOP_Technical_Report.docx) and [GPT-6.1-sol HAZOP worksheet (.xlsx)](docs/GPT6.1_HAZOP_Worksheet_review.xlsx) document the 172 final scenarios, following Chair review of 173 preliminary scenarios, with two excluded and one added.
+The [technical report](docs/HAZOP_Technical_Report.docx) and [generated HAZOP worksheet (.xlsx)](docs/GPT6.1_HAZOP_Worksheet_review.xlsx) document for one of the case study.
